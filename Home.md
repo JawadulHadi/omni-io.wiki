@@ -1,6 +1,6 @@
-# Omni.io Wiki
+# Omni.io 
 
-**AI customer support that degrades gracefully instead of failing.** Omni.io is multi-tenant RAG on NestJS, PostgreSQL row-level security + pgvector, BullMQ, Gemini and React.
+**AI customer support that degrades gracefully instead of failing.** Omni.io is multi-tenant RAG on NestJS, PostgreSQL row-level security + pgvector, BullMQ, Gemini, and React.
 
 Every question gets an answer:
 
